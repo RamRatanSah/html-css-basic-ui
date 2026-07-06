@@ -1,0 +1,65 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "helvetica", "Arial", sans-serif;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#main{
+    width: 100%;
+    height: 100%;
+    background-color: white;
+    color: black;
+}
+#navb{
+    padding: 20px 30px;
+}
+#navb a{
+    text-decoration: none;
+    color: rgba(0, 0, 0, 0.873);
+    margin-right: 20px;
+    font-weight: bold;
+}
+#main>h1{
+    font-size: 280px;
+    padding: 40px 60px;
+    color: #010106;
+}
+#btmlft{
+    padding: 20px 30px;
+    width:300px;
+}
+#lftbtm{
+    padding: 0px 30px;
+    width:300px;
+}
+#lstbr{
+    position: absolute;
+    bottom: 0;
+    left: 1%;
+    display: flex;
+    justify-content: space-between;
+    width: 94%;
+}
+#lstbr>h3{
+    font-size: 30px;
+}
+#main>img{
+    height: 250px;
+    position: absolute;
+}
+#img1{
+    top: 49%;
+    left: 40%;
+}
+#img2{
+    top: 39%;
+    left: 51%;
+}
+#img3{
+    top: 49%;
+    left: 62%;
+}
